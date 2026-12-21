@@ -26,6 +26,12 @@
         <img id="dog" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSh4GKXxOctMelcuzhfip-ikPbHtFEEP30zKxtDVh7Lbw&s=10" alt="dog" height="300" width="200">
         <br>
         <button  id="button1" onclick="change()">Click Me</button>
+        <br>
+        <h2 id=title> NAME LIST</h2>
+  <br>
+  <input id="user input" type="text" placeholder="enter the name">
+  <br>
+  <button id
 
         <script src="script.js"></script>                                
  </body>
