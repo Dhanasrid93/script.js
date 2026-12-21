@@ -14,3 +14,9 @@
   border-width:5px
 
 }
+#button2{
+  background-color:lightyellow;
+  padding: 5px 10px;
+  border-color:darkred;
+  border-radius:10px
+}
