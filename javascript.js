@@ -16,3 +16,11 @@ else{
 	
 }
 }
+function change(){
+		var input=document.getElementById("user input");
+		var list=document.getElementById("Name List");
+		var item=document.createElement("li");
+		item.textContent=input.value;
+		list.append(text);
+		input.value="";
+	}
