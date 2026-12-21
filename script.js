@@ -27,11 +27,15 @@
         <br>
         <button  id="button1" onclick="change()">Click Me</button>
         <br>
-        <h2 id=title> NAME LIST</h2>
-  <br>
-  <input id="user input" type="text" placeholder="enter the name">
-  <br>
-  <button id
+         <h2 id="title"> NAME LIST</h2>
+        <br>
+        <input id= "user_input" type="text" placeholder="enter the name">
+        <br>
+        <ol id="Name_list" type="A"> </ol>
+        <br>
+        <button  id="button2" onclick="change()">input</button>
+  
+
 
         <script src="script.js"></script>                                
  </body>
