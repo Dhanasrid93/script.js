@@ -1,15 +1,18 @@
-function change()
-	var head=document.getelementByID("heading");
-	console.log("button clickerd");
-	if(head.textcontent=="Cloud");{
-	head.textcontent="java";
-	head.style.coloe="blue";
-	head.style.FontFamily="Century Gopthic";
+function change(){
+	var head=document.getElementById("headline");
+	
+	if(head.textContent=="Java"){
+	head.textContent="Cloud";
+	head.style.color="blue";
+	head.style.fontFamily="Arial";
+	head.style.fontSize="30px";
+	
 }
 else{
-	head.textContent="Colud";
+	head.textContent="Java";
 	head.style.color="red";
-	head.style.FontFamily="arial";
-}
-
+	head.style.fontFamily="Geotgia";
+	head.style.fontSize="40px";
 	
+}
+}
