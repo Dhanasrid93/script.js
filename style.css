@@ -1,0 +1,16 @@
+#heading{
+  color:palevioletred;
+  font-family: monospace;
+
+}
+#button{
+   background-color: lightgray;
+  color: #7d0ac0;
+  padding: 10px 20px;
+  border-radius: 1px;
+  font-weight: 600;
+  cursor: progress;
+  align-items: center; 
+  border-width:5px
+
+}
