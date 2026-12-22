@@ -34,6 +34,16 @@
         <ol id="Name_list" type="A"> </ol>
         <br>
         <button  id="button2" onclick="change()">input</button>
+  <br>
+        <br>
+        <img id="image" src="https://assets.epicurious.com/photos/64a845e67799ee8651e4fb8f/1:1/w_2560%2Cc_limit/AshaGrilledChickenSalad_RECIPE_070523_56498.jpg" alt="image" height="300" widht="200" >
+        <br>
+        <br>
+         <button id="inBtn" type="button">Zoom In (+)</button>
+    <button id="outBtn" type="button">Zoom Out (-)</button>
+    
+
+
   
 
 
