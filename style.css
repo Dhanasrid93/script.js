@@ -1,22 +1,27 @@
-#heading{
-  color:palevioletred;
-  font-family: monospace;
 
+function change(){
+	var head=document.getElementById("headline");
+	
+	if(head.textContent=="Java"){
+	head.textContent="Cloud";
+	head.style.color="blue";
+	head.style.fontFamily="Arial";
+	head.style.fontSize="30px";
+	
 }
-#button{
-   background-color: lightgray;
-  color: #7d0ac0;
-  padding: 10px 20px;
-  border-radius: 1px;
-  font-weight: 600;
-  cursor: progress;
-  align-items: center; 
-  border-width:5px
-
+else{
+	head.textContent="Java";
+	head.style.color="red";
+	head.style.fontFamily="Geotgia";
+	head.style.fontSize="40px";
+	
 }
-#button2{
-  background-color:lightyellow;
-  padding: 5px 10px;
-  border-color:darkred;
-  border-radius:10px
 }
+function change(){
+		var input=document.getElementById("userinput");
+		var list=document.getElementById("Name_list");
+		var item=document.createElement("li");
+		item.textContent=input.value;
+		list.appendChild(item);
+		input.value="";
+	}
